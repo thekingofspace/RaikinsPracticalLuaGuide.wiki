@@ -51,5 +51,3 @@ else
     print("None of the conditions were met.")
 end
 ```
-
-This basic structure allows you to build logic that responds dynamically to different values and conditions in your program. By mastering variables and if statements, you lay the groundwork for more complex and functional scripts.
