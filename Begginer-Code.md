@@ -1,5 +1,3 @@
-To begin, let's cover the foundational concepts you'll need to understand.
-
 ## Variables
 
 Variables are fundamental in any programming project. They serve various purposes, such as simplifying your code and conserving space. Variables are particularly vital when working with ModuleScripts. To define a variable in Lua, you use the following syntax:
@@ -8,7 +6,11 @@ Variables are fundamental in any programming project. They serve various purpose
 local variableName = "Initial Value"
 ```
 
-> You can later modify this variable simply by assigning a new value to it, like so: `variableName = "New Value"`
+You can later modify this variable simply by assigning a new value to it:
+
+```lua
+variableName = "New Value"
+```
 
 For storing more complex data, you can use a table. Tables allow you to organize multiple pieces of related data under a single variable:
 
@@ -26,6 +28,14 @@ print(complexVariable.text)  -- Output: example
 print(complexVariable.level) -- Output: 5
 ```
 
+You can combine string variables using the concatenation operator `..`. For example:
+
+```lua
+local test = "Test"
+local combined = "Text" .. test
+print(combined)  -- Output: TextTest
+```
+
 ## If Statements
 
 If statements are used to execute code based on certain conditions. When working with variables, an if statement allows you to check the value of a variable and perform actions accordingly. In Lua, you use `==` for comparison, as using a single `=` is reserved for assignment.
@@ -38,7 +48,7 @@ if variableName == "Test" then
 end
 ```
 
-> Notice that most if statements will conclude with an `end` keyword. This signifies the end of the conditional block.
+Notice that most if statements will conclude with an `end` keyword. This signifies the end of the conditional block.
 
 If statements can be expanded to include else and elseif clauses, providing more control over the flow of your program:
 
@@ -51,3 +61,61 @@ else
     print("None of the conditions were met.")
 end
 ```
+
+## Functions
+
+A function is a useful tool that allows you to encapsulate a block of code, making it reusable and organized. You define a function in Lua using the following syntax:
+
+```lua
+local function Test()
+    print("This is a test function.")
+end
+```
+
+You can call a function using its name:
+
+```lua
+Test()  -- Output: This is a test function.
+```
+
+Functions can also accept parameters, which allows you to pass data into the function:
+
+```lua
+local function Test(text)
+    print(text)
+end
+
+local text = "Hello, world!"
+Test(text)  -- Output: Hello, world!
+```
+
+### Returning Values from Functions
+
+The `return` statement allows a function to send data back to the part of the code that called it. This is useful when you need a function to produce a result that other parts of your program can use.
+
+Here's an example of a function that returns a value:
+
+```lua
+local function add(a, b)
+    return a + b
+end
+
+local sum = add(5, 3)
+print(sum)  -- Output: 8
+```
+
+You can return multiple values from a function as well:
+
+```lua
+local function divide(a, b)
+    local quotient = a / b
+    local remainder = a % b
+    return quotient, remainder
+end
+
+local quotient , remainder = divide(10, 3)
+print(q)  -- Output: 3.3333333333333
+print(r)  -- Output: 1
+```
+
+This function takes two numbers, divides them, and returns both the quotient and the remainder.
