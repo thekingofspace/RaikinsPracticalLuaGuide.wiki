@@ -49,42 +49,77 @@ end
 ```
 
 There are a lot of if conditional checks, below is a list of them and how you can use them.
-```lua
--- not equal
-if not a == b then
-    -- code to execute if a is not equal to b
-end
+Certainly! Here’s an expanded explanation of each comparison operator in Lua and how they work:
 
--- Equal to
-if a == b then
-    -- code to execute if a is equal to b
-end
+1. **Not Equal (`~=`)**
+   ```lua
+   -- Not equal
+   if a ~= b then
+       -- code to execute if a is not equal to b
+   end
+   ```
+   - This condition evaluates to `true` if the value of `a` is not equal to the value of `b`.
+   - For example, if `a` is `5` and `b` is `7`, then `a ~= b` is `true` because `5` is not equal to `7`.
 
--- Not equal to
-if a ~= b then
-    -- code to execute if a is not equal to b
-end
+2. **Equal To (`==`)**
+   ```lua
+   -- Equal to
+   if a == b then
+       -- code to execute if a is equal to b
+   end
+   ```
+   - This condition evaluates to `true` if the value of `a` is equal to the value of `b`.
+   - For example, if `a` is `10` and `b` is `10`, then `a == b` is `true` because both values are the same.
 
--- Less than
-if a < b then
-    -- code to execute if a is less than b
-end
+3. **Less Than (`<`)**
+   ```lua
+   -- Less than
+   if a < b then
+       -- code to execute if a is less than b
+   end
+   ```
+   - This condition evaluates to `true` if the value of `a` is strictly less than the value of `b`.
+   - For example, if `a` is `3` and `b` is `8`, then `a < b` is `true` because `3` is less than `8`.
 
--- Greater than
-if a > b then
-    -- code to execute if a is greater than b
-end
+4. **Greater Than (`>`)**
+   ```lua
+   -- Greater than
+   if a > b then
+       -- code to execute if a is greater than b
+   end
+   ```
+   - This condition evaluates to `true` if the value of `a` is strictly greater than the value of `b`.
+   - For example, if `a` is `15` and `b` is `10`, then `a > b` is `true` because `15` is greater than `10`.
 
--- Less than or equal to
-if a <= b then
-    -- code to execute if a is less than or equal to b
-end
+5. **Less Than or Equal To (`<=`)**
+   ```lua
+   -- Less than or equal to
+   if a <= b then
+       -- code to execute if a is less than or equal to b
+   end
+   ```
+   - This condition evaluates to `true` if the value of `a` is either less than or equal to the value of `b`.
+   - For example, if `a` is `4` and `b` is `4`, or `a` is `3` and `b` is `4`, then `a <= b` is `true` in both cases.
 
--- Greater than or equal to
-if a >= b then
-    -- code to execute if a is greater than or equal to b
-end
-```
+6. **Greater Than or Equal To (`>=`)**
+   ```lua
+   -- Greater than or equal to
+   if a >= b then
+       -- code to execute if a is greater than or equal to b
+   end
+   ```
+   - This condition evaluates to `true` if the value of `a` is either greater than or equal to the value of `b`.
+   - For example, if `a` is `7` and `b` is `7`, or `a` is `8` and `b` is `7`, then `a >= b` is `true` in both cases.
+
+### Note on Syntax:
+- In your original code snippet, you have a slight inconsistency with the use of the `not` operator combined with `==`. It should be replaced with `~=` for clarity and correctness.
+- Correcting it would look like this:
+  ```lua
+  -- Not equal (correctly written)
+  if a ~= b then
+      -- code to execute if a is not equal to b
+  end
+  ```
 
 Notice that most if statements will conclude with an `end` keyword. This signifies the end of the conditional block.
 
