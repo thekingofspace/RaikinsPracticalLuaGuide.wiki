@@ -48,6 +48,44 @@ if variableName == "Test" then
 end
 ```
 
+There are a lot of if conditional checks below is a list of them.
+```lua
+not
+if not a == b then
+    -- code to execute if a is not equal to b
+end
+
+-- Equal to
+if a == b then
+    -- code to execute if a is equal to b
+end
+
+-- Not equal to
+if a ~= b then
+    -- code to execute if a is not equal to b
+end
+
+-- Less than
+if a < b then
+    -- code to execute if a is less than b
+end
+
+-- Greater than
+if a > b then
+    -- code to execute if a is greater than b
+end
+
+-- Less than or equal to
+if a <= b then
+    -- code to execute if a is less than or equal to b
+end
+
+-- Greater than or equal to
+if a >= b then
+    -- code to execute if a is greater than or equal to b
+end
+```
+
 Notice that most if statements will conclude with an `end` keyword. This signifies the end of the conditional block.
 
 If statements can be expanded to include else and elseif clauses, providing more control over the flow of your program:
