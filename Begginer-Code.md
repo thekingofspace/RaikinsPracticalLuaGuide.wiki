@@ -120,7 +120,7 @@ print(r)  -- Output: 1
 
 This function takes two numbers, divides them, and returns both the quotient and the remainder.
 
-# Object Functions
+## Object Functions
 
 An object in Lua often has multiple attributes, some of which hold information. For example, many objects have a `.Name` attribute, which returns the name of the object. You can change this attribute in a script as follows:
 
