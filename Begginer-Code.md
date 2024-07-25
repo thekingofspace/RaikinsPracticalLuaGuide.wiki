@@ -119,3 +119,50 @@ print(r)  -- Output: 1
 ```
 
 This function takes two numbers, divides them, and returns both the quotient and the remainder.
+
+# Object Functions
+
+An object in Lua often has multiple attributes, some of which hold information. For example, many objects have a `.Name` attribute, which returns the name of the object. You can change this attribute in a script as follows:
+
+```lua
+Object.Name = "Text"
+```
+
+This code will alter the name of the object. Almost all attributes of an object can be modified similarly. You can also store these attribute values in variables:
+
+```lua
+local name = Object.Name
+```
+
+Handling events is slightly more complex but can be easily managed. A commonly used event is `Changed`:
+
+```lua
+local function divide(a, b)
+    local quotient = a / b
+    local remainder = a % b
+    return quotient, remainder
+end
+object.Changed:connect(divide)
+```
+
+This code runs the `divide` function whenever the object changes. To save space, you can also define the function inline:
+
+```lua
+object.Changed:connect(function()
+    local quotient = a / b
+    local remainder = a % b
+    return quotient, remainder
+end)
+```
+
+Events can also handle variables, as shown in the following example:
+
+```lua
+local clickDetector = script.Parent
+
+clickDetector.OnMouseClick:connect(function(player)
+    print(player.Name)
+end)
+```
+
+This code prints the name of the player who clicked it.
