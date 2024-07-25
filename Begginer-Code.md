@@ -111,16 +111,6 @@ Certainly! Here’s an expanded explanation of each comparison operator in Lua a
    - This condition evaluates to `true` if the value of `a` is either greater than or equal to the value of `b`.
    - For example, if `a` is `7` and `b` is `7`, or `a` is `8` and `b` is `7`, then `a >= b` is `true` in both cases.
 
-### Note on Syntax:
-- In your original code snippet, you have a slight inconsistency with the use of the `not` operator combined with `==`. It should be replaced with `~=` for clarity and correctness.
-- Correcting it would look like this:
-  ```lua
-  -- Not equal (correctly written)
-  if a ~= b then
-      -- code to execute if a is not equal to b
-  end
-  ```
-
 Notice that most if statements will conclude with an `end` keyword. This signifies the end of the conditional block.
 
 If statements can be expanded to include else and elseif clauses, providing more control over the flow of your program:
