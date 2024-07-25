@@ -48,8 +48,8 @@ if variableName == "Test" then
 end
 ```
 
-There are a lot of if conditional checks, below is a list of them and how you can use them.
-Certainly! Here’s an expanded explanation of each comparison operator in Lua and how they work:
+There are a lot of if conditional checks, below is a list of them and how you can use them
+### For Numbers:
 
 1. **Not Equal (`~=`)**
    ```lua
@@ -59,7 +59,7 @@ Certainly! Here’s an expanded explanation of each comparison operator in Lua a
    end
    ```
    - This condition evaluates to `true` if the value of `a` is not equal to the value of `b`.
-   - For example, if `a` is `5` and `b` is `7`, then `a ~= b` is `true` because `5` is not equal to `7`.
+   - Example: If `a` is `5` and `b` is `7`, then `a ~= b` is `true` because `5` is not equal to `7`.
 
 2. **Equal To (`==`)**
    ```lua
@@ -69,7 +69,7 @@ Certainly! Here’s an expanded explanation of each comparison operator in Lua a
    end
    ```
    - This condition evaluates to `true` if the value of `a` is equal to the value of `b`.
-   - For example, if `a` is `10` and `b` is `10`, then `a == b` is `true` because both values are the same.
+   - Example: If `a` is `10` and `b` is `10`, then `a == b` is `true` because both values are the same.
 
 3. **Less Than (`<`)**
    ```lua
@@ -79,7 +79,7 @@ Certainly! Here’s an expanded explanation of each comparison operator in Lua a
    end
    ```
    - This condition evaluates to `true` if the value of `a` is strictly less than the value of `b`.
-   - For example, if `a` is `3` and `b` is `8`, then `a < b` is `true` because `3` is less than `8`.
+   - Example: If `a` is `3` and `b` is `8`, then `a < b` is `true` because `3` is less than `8`.
 
 4. **Greater Than (`>`)**
    ```lua
@@ -89,7 +89,7 @@ Certainly! Here’s an expanded explanation of each comparison operator in Lua a
    end
    ```
    - This condition evaluates to `true` if the value of `a` is strictly greater than the value of `b`.
-   - For example, if `a` is `15` and `b` is `10`, then `a > b` is `true` because `15` is greater than `10`.
+   - Example: If `a` is `15` and `b` is `10`, then `a > b` is `true` because `15` is greater than `10`.
 
 5. **Less Than or Equal To (`<=`)**
    ```lua
@@ -99,7 +99,7 @@ Certainly! Here’s an expanded explanation of each comparison operator in Lua a
    end
    ```
    - This condition evaluates to `true` if the value of `a` is either less than or equal to the value of `b`.
-   - For example, if `a` is `4` and `b` is `4`, or `a` is `3` and `b` is `4`, then `a <= b` is `true` in both cases.
+   - Example: If `a` is `4` and `b` is `4`, or `a` is `3` and `b` is `4`, then `a <= b` is `true` in both cases.
 
 6. **Greater Than or Equal To (`>=`)**
    ```lua
@@ -109,7 +109,71 @@ Certainly! Here’s an expanded explanation of each comparison operator in Lua a
    end
    ```
    - This condition evaluates to `true` if the value of `a` is either greater than or equal to the value of `b`.
-   - For example, if `a` is `7` and `b` is `7`, or `a` is `8` and `b` is `7`, then `a >= b` is `true` in both cases.
+   - Example: If `a` is `7` and `b` is `7`, or `a` is `8` and `b` is `7`, then `a >= b` is `true` in both cases.
+
+### For Strings:
+
+When comparing strings, Lua uses lexicographical order (similar to dictionary order) for relational comparisons. Here’s how it works:
+
+1. **Not Equal (`~=`)**
+   ```lua
+   -- Not equal
+   if a ~= b then
+       -- code to execute if a is not equal to b
+   end
+   ```
+   - This condition evaluates to `true` if the string `a` is not equal to the string `b`.
+   - Example: If `a` is `"apple"` and `b` is `"banana"`, then `a ~= b` is `true` because `"apple"` is not the same as `"banana"`.
+
+2. **Equal To (`==`)**
+   ```lua
+   -- Equal to
+   if a == b then
+       -- code to execute if a is equal to b
+   end
+   ```
+   - This condition evaluates to `true` if the string `a` is exactly the same as the string `b`.
+   - Example: If `a` is `"dog"` and `b` is `"dog"`, then `a == b` is `true` because both strings are identical.
+
+3. **Less Than (`<`)**
+   ```lua
+   -- Less than
+   if a < b then
+       -- code to execute if a is less than b
+   end
+   ```
+   - This condition evaluates to `true` if the string `a` is lexicographically less than the string `b`.
+   - Example: If `a` is `"cat"` and `b` is `"dog"`, then `a < b` is `true` because `"cat"` comes before `"dog"` in alphabetical order.
+
+4. **Greater Than (`>`)**
+   ```lua
+   -- Greater than
+   if a > b then
+       -- code to execute if a is greater than b
+   end
+   ```
+   - This condition evaluates to `true` if the string `a` is lexicographically greater than the string `b`.
+   - Example: If `a` is `"elephant"` and `b` is `"dog"`, then `a > b` is `true` because `"elephant"` comes after `"dog"` in alphabetical order.
+
+5. **Less Than or Equal To (`<=`)**
+   ```lua
+   -- Less than or equal to
+   if a <= b then
+       -- code to execute if a is less than or equal to b
+   end
+   ```
+   - This condition evaluates to `true` if the string `a` is either lexicographically less than or the same as the string `b`.
+   - Example: If `a` is `"apple"` and `b` is `"banana"`, then `a <= b` is `true` because `"apple"` comes before `"banana"`.
+
+6. **Greater Than or Equal To (`>=`)**
+   ```lua
+   -- Greater than or equal to
+   if a >= b then
+       -- code to execute if a is greater than or equal to b
+   end
+   ```
+   - This condition evaluates to `true` if the string `a` is either lexicographically greater than or the same as the string `b`.
+   - Example: If `a` is `"grape"` and `b` is `"banana"`, then `a >= b` is `true` because `"grape"` comes after `"banana"`.
 
 Notice that most if statements will conclude with an `end` keyword. This signifies the end of the conditional block.
 
