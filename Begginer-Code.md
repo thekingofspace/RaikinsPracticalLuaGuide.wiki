@@ -48,9 +48,9 @@ if variableName == "Test" then
 end
 ```
 
-There are a lot of if conditional checks below is a list of them.
+There are a lot of if conditional checks, below is a list of them and how you can use them.
 ```lua
-not
+-- not equal
 if not a == b then
     -- code to execute if a is not equal to b
 end
