@@ -292,4 +292,132 @@ clickDetector.OnMouseClick:connect(function(player)
 end)
 ```
 
-This code prints the name of the player who clicked it.
+This code prints the name of the player who clicked it."
+
+### Creating Tables
+
+```lua
+-- Creating an empty table
+local myTable = {}
+
+-- Creating a table with initial values
+local myTable = {
+    key1 = "value1",
+    key2 = 2,
+    key3 = true
+}
+
+-- Creating an array-like table
+local arrayTable = {"value1", "value2", "value3"}
+```
+
+### Accessing Table Elements
+
+```lua
+-- Accessing elements by key
+print(myTable.key1)       -- Output: value1
+print(myTable["key2"])    -- Output: 2
+
+-- Accessing elements in an array-like table
+print(arrayTable[1])      -- Output: value1
+print(arrayTable[2])      -- Output: value2
+```
+
+### Modifying Table Elements
+
+```lua
+-- Adding or updating elements
+myTable.key4 = "new value"
+myTable["key1"] = "updated value"
+
+-- Modifying elements in an array-like table
+arrayTable[1] = "new value1"
+```
+
+### Iterating Over Tables
+
+```lua
+-- Using pairs() for key-value pairs
+for _, value in pairs(myTable) do
+    print(value)
+end
+
+-- Using ipairs() for array-like tables
+for index, value in ipairs(arrayTable) do
+    print(index, value)
+end
+```
+
+### Removing Table Elements
+
+```lua
+-- Removing elements by setting them to nil
+myTable.key1 = nil
+arrayTable[1] = nil
+```
+
+### Table Functions
+
+```lua
+-- Getting the length of an array-like table
+print(#arrayTable)   -- Output: length of the table
+
+-- Concatenating table elements (array-like)
+local concatenatedString = table.concat(arrayTable, ", ")
+print(concatenatedString)  -- Output: value1, value2, value3
+
+-- Inserting and removing elements (array-like)
+table.insert(arrayTable, "new value")
+table.remove(arrayTable, 2)
+```
+
+### Nested Tables
+
+```lua
+-- Creating nested tables
+local nestedTable = {
+    innerTable = {
+        key1 = "value1",
+        key2 = 2
+    }
+}
+
+-- Accessing nested table elements
+print(nestedTable.innerTable.key1)  -- Output: value1
+```
+
+### Metatables and Metamethods
+
+```lua
+-- Setting a metatable
+local myTable = {}
+local metatable = {
+    __index = function(table, key)
+        return "default value"
+    end
+}
+setmetatable(myTable, metatable)
+
+-- Accessing an undefined key (triggers __index)
+print(myTable.undefinedKey)  -- Output: default value
+```
+
+### Common Table Methods
+
+```lua
+-- Copying a table (shallow copy)
+function shallowCopy(original)
+    local copy = {}
+    for key, value in pairs(original) do
+        copy[key] = value
+    end
+    return copy
+end
+
+-- Merging two tables
+function mergeTables(t1, t2)
+    for key, value in pairs(t2) do
+        t1[key] = value
+    end
+end
+```
