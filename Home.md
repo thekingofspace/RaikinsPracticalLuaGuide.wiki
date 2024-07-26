@@ -1,1 +1,1 @@
-Welcome to the RaikinsPracticalLuaGuide wiki!
+Welcome to the guide make your way down the beginner guide to get a good idea
